@@ -1,0 +1,209 @@
+{
+  "id": "sbp30",
+  "courses": [
+    [
+      [
+        "TES 112E",
+        "Visual Communication I",
+        3,
+        4
+      ],
+      [
+        "MAT 103E",
+        "Mathematics I",
+        4,
+        5
+      ],
+      [
+        "TES 111E",
+        "Project I",
+        5,
+        8
+      ],
+      [
+        "SBP 119",
+        "Şehir ve Bölge Planlamaya Giriş ve Etik",
+        2,
+        2
+      ],
+      [
+        "TES 113E",
+        "Basic Design and Visual Arts",
+        2,
+        4
+      ],
+      [
+        "SBP 120E",
+        "Introduction to Computer Systems in Urban Studies",
+        1.5,
+        2
+      ],
+      [
+        "ING 100",
+        "EAP Through Global Goals",
+        3,
+        3
+      ]
+    ],
+    [
+      [
+        "EKO 201E",
+        "Economics",
+        3,
+        3
+      ],
+      [
+        "TES 122E",
+        "Visual Communication II",
+        3,
+        4
+      ],
+      [
+        "TES 121E",
+        "Project II",
+        5,
+        8
+      ],
+      [
+        "SBP 126",
+        "CBS ve Planlama",
+        2.5,
+        3
+      ],
+      [
+        "ING 112A",
+        "Basics of Academic Writing",
+        2,
+        3
+      ],
+      [
+        "SBP 205E",
+        "Statistics",
+        2,
+        3
+      ],
+      [
+        "DAN 102",
+        "Girişimcilik ve Kariyer Danışmanlığı",
+        0,
+        2
+      ]
+    ]
+  ],
+  "pool": [
+    [
+      "SBP 223",
+      "Arazi Kullanım Planlaması",
+      3,
+      3
+    ],
+    [
+      "SBP 252",
+      "Konut ve Yöre Planlaması",
+      3,
+      3
+    ],
+    [
+      "SBP 262",
+      "Peyzaj Planlaması ve Tasarım",
+      3,
+      3
+    ],
+    [
+      "SBP 207",
+      "Proje III",
+      5,
+      8
+    ],
+    [
+      "SBP 232",
+      "Şehir Tarihi",
+      3,
+      3
+    ],
+    [
+      "SBP 242E",
+      "Planning Theory and Techniques",
+      3,
+      3
+    ],
+    [
+      "SBP 218",
+      "Proje IV",
+      5,
+      8
+    ],
+    [
+      "SBP 208",
+      "Şehir Ekonomisi",
+      3,
+      3
+    ],
+    [
+      "SBP 338",
+      "Planlamada Kantitatif Yöntemler",
+      3,
+      3
+    ],
+    [
+      "SBP 210",
+      "Şehir Sosyolojisi",
+      3,
+      3
+    ],
+    [
+      "ING 201A",
+      "Essentials of Research Paper Writing",
+      2,
+      3
+    ],
+    [
+      "SBP 311",
+      "Proje V",
+      5,
+      8
+    ],
+    [
+      "SBP 327",
+      "Şehir Hukuku ve Şehir Yönetimi",
+      3,
+      3
+    ],
+    [
+      "SBP 317",
+      "Bölge Bilimi ve Planlama",
+      3,
+      3
+    ],
+    [
+      "SBP 245",
+      "Şehirsel Ulaşım",
+      3,
+      3
+    ],
+    [
+      "SBP 323",
+      "Şehirsel Tasarım",
+      3,
+      3
+    ],
+    [
+      "SBP 312",
+      "Proje VI",
+      5,
+      8
+    ],
+    [
+      "SBP 318",
+      "Koruma ve Planlama",
+      3,
+      3
+    ],
+    [
+      "SBP 411",
+      "Proje VII",
+      5,
+      8
+    ]
+  ]
+}
