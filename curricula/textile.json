@@ -1,0 +1,275 @@
+{
+  "id": "textile",
+  "courses": [
+    [
+      [
+        "KIM 101E",
+        "General Chemistry I",
+        3,
+        3
+      ],
+      [
+        "KIM 101EL",
+        "General Chemistry I Lab",
+        1,
+        2
+      ],
+      [
+        "BIL 100E",
+        "Introduction to Python",
+        2,
+        3
+      ],
+      [
+        "MAT 103E",
+        "Mathematics I",
+        4,
+        5
+      ],
+      [
+        "FIZ 101E",
+        "Physics I",
+        3,
+        3
+      ],
+      [
+        "RES 107E",
+        "Technical Drawing",
+        2,
+        3
+      ],
+      [
+        "FIZ 101EL",
+        "Physics I Laboratory",
+        1,
+        2
+      ],
+      [
+        "TEK 113E",
+        "Introduction to Textile Engineering & Ethics",
+        1.5,
+        2
+      ],
+      [
+        "ING 100",
+        "EAP Through Global Goals",
+        3,
+        3
+      ]
+    ],
+    [
+      [
+        "TEK 116E",
+        "Fiber Science",
+        2.5,
+        3
+      ],
+      [
+        "KIM 205E",
+        "Organic Chemistry",
+        3,
+        3
+      ],
+      [
+        "MAT 104E",
+        "Mathematics II",
+        4,
+        5
+      ],
+      [
+        "FIZ 102E",
+        "Physics II",
+        3,
+        3
+      ],
+      [
+        "FIZ 102EL",
+        "Physics II Laboratory",
+        1,
+        2
+      ],
+      [
+        "BIL 113E",
+        "Scientific & Engineering Computing (MATLAB)",
+        2,
+        3
+      ],
+      [
+        "ING 112A",
+        "Basics of Academic Writing",
+        2,
+        3
+      ],
+      [
+        "DAN 102",
+        "Girişimcilik ve Kariyer Danışmanlığı",
+        0,
+        2
+      ]
+    ]
+  ],
+  "pool": [
+    [
+      "ING 201A",
+      "Essentials of Research Paper Writing",
+      2,
+      3
+    ],
+    [
+      "ITB",
+      "ITB elective",
+      3,
+      3
+    ],
+    [
+      "MEK 205E",
+      "Engineering Mechanics",
+      3,
+      3
+    ],
+    [
+      "MAL 201E",
+      "Materials Science",
+      3,
+      3
+    ],
+    [
+      "MAT 210E",
+      "Engineering Mathematics",
+      4,
+      4
+    ],
+    [
+      "TEK 213E",
+      "Textile Chemistry",
+      2.5,
+      3
+    ],
+    [
+      "TEK 233E",
+      "Introduction to Yarn Spinning",
+      2.5,
+      3
+    ],
+    [
+      "EKO 201E",
+      "Economics",
+      3,
+      3
+    ],
+    [
+      "MUK 207E",
+      "Strength of Materials",
+      3,
+      3
+    ],
+    [
+      "TEK 234E",
+      "Weaving Preparation",
+      2.5,
+      3
+    ],
+    [
+      "MAT 271E",
+      "Probability and Statistics",
+      3,
+      3
+    ],
+    [
+      "MAT 202E",
+      "Numerical Methods",
+      3,
+      3
+    ],
+    [
+      "TEK 254E",
+      "Knitting Technology",
+      2.5,
+      3
+    ],
+    [
+      "TER 201E",
+      "Thermodynamics",
+      3,
+      3
+    ],
+    [
+      "TEK 345E",
+      "Clothing Technology",
+      2.5,
+      3
+    ],
+    [
+      "TEK 303E",
+      "Textile and Fashion Marketing",
+      2,
+      2
+    ],
+    [
+      "TEK 307E",
+      "Textile and Garment Testing",
+      2,
+      3
+    ],
+    [
+      "TEK 301E",
+      "Nonwoven Technology",
+      2.5,
+      3
+    ],
+    [
+      "TEK 304E",
+      "Yarn Spinning Technologies",
+      2.5,
+      3
+    ],
+    [
+      "TEK 392E",
+      "Design in Textile Engineering",
+      1,
+      1
+    ],
+    [
+      "TEK 302E",
+      "Introduction to Coloration & Finishing",
+      2,
+      3
+    ],
+    [
+      "AKM 204E",
+      "Fluid Mechanics",
+      3,
+      3
+    ],
+    [
+      "TEK 306E",
+      "Weaving Technology",
+      2.5,
+      3
+    ],
+    [
+      "TEK 401E",
+      "Design of Woven Fabrics",
+      2,
+      3
+    ],
+    [
+      "TEK 403E",
+      "Textile Finishing Processes",
+      2,
+      2
+    ],
+    [
+      "TEK 4901E",
+      "Textile Engineering Design I",
+      4,
+      7
+    ],
+    [
+      "TEK 4902E",
+      "Textile Engineering Design II",
+      4,
+      7
+    ]
+  ]
+}
