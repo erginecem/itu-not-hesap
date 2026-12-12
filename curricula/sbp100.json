@@ -1,0 +1,209 @@
+{
+  "id": "sbp100",
+  "courses": [
+    [
+      [
+        "TES 112E",
+        "Visual Communication I",
+        3,
+        4
+      ],
+      [
+        "MAT 103E",
+        "Mathematics I",
+        4,
+        5
+      ],
+      [
+        "TES 111E",
+        "Project I",
+        5,
+        8
+      ],
+      [
+        "SBP 119E",
+        "Introduction to Urban and Regional Planning & Ethics",
+        2,
+        2
+      ],
+      [
+        "TES 113E",
+        "Basic Design and Visual Arts",
+        2,
+        4
+      ],
+      [
+        "SBP 120E",
+        "Introduction to Computer Systems in Urban Studies",
+        1.5,
+        2
+      ],
+      [
+        "ING 100",
+        "EAP Through Global Goals",
+        3,
+        3
+      ]
+    ],
+    [
+      [
+        "EKO 201E",
+        "Economics",
+        3,
+        3
+      ],
+      [
+        "TES 122E",
+        "Visual Communication II",
+        3,
+        4
+      ],
+      [
+        "TES 121E",
+        "Project II",
+        5,
+        8
+      ],
+      [
+        "SBP 126E",
+        "GIS and Planning",
+        2.5,
+        3
+      ],
+      [
+        "ING 112A",
+        "Basics of Academic Writing",
+        2,
+        3
+      ],
+      [
+        "SBP 205E",
+        "Statistics",
+        2,
+        3
+      ],
+      [
+        "DAN 102",
+        "Girişimcilik ve Kariyer Danışmanlığı",
+        0,
+        2
+      ]
+    ]
+  ],
+  "pool": [
+    [
+      "SBP 223E",
+      "Land Use Planning",
+      3,
+      3
+    ],
+    [
+      "SBP 252E",
+      "Housing and Site Planning",
+      3,
+      3
+    ],
+    [
+      "SBP 262E",
+      "Landscape Planning and Design",
+      3,
+      3
+    ],
+    [
+      "SBP 207E",
+      "Project III",
+      5,
+      8
+    ],
+    [
+      "SBP 232E",
+      "The City in History",
+      3,
+      3
+    ],
+    [
+      "SBP 242E",
+      "Planning Theory and Techniques",
+      3,
+      3
+    ],
+    [
+      "SBP 218E",
+      "Project IV",
+      5,
+      8
+    ],
+    [
+      "SBP 208E",
+      "Urban Economics",
+      3,
+      3
+    ],
+    [
+      "SBP 338E",
+      "Quantitative Methods in Planning",
+      3,
+      3
+    ],
+    [
+      "SBP 210E",
+      "Urban Sociology",
+      3,
+      3
+    ],
+    [
+      "ING 201A",
+      "Essentials of Research Paper Writing",
+      2,
+      3
+    ],
+    [
+      "SBP 311E",
+      "Project V",
+      5,
+      8
+    ],
+    [
+      "SBP 327E",
+      "Urban Law and Management",
+      3,
+      3
+    ],
+    [
+      "SBP 317E",
+      "Regional Science and Planning",
+      3,
+      3
+    ],
+    [
+      "SBP 245E",
+      "Urban Transportation",
+      3,
+      3
+    ],
+    [
+      "SBP 323E",
+      "Urban Design",
+      3,
+      3
+    ],
+    [
+      "SBP 312E",
+      "Project VI",
+      5,
+      8
+    ],
+    [
+      "SBP 318E",
+      "Heritage Conservation and Planning",
+      3,
+      3
+    ],
+    [
+      "SBP 411E",
+      "Project VII",
+      5,
+      8
+    ]
+  ]
+}
