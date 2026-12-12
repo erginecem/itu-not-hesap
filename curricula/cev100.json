@@ -1,0 +1,341 @@
+{
+  "id": "cev100",
+  "courses": [
+    [
+      [
+        "KIM 101E",
+        "General Chemistry I",
+        3,
+        3
+      ],
+      [
+        "KIM 101EL",
+        "General Chemistry I Lab",
+        1,
+        2
+      ],
+      [
+        "MAT 103E",
+        "Mathematics I",
+        4,
+        5
+      ],
+      [
+        "FIZ 101E",
+        "Physics I",
+        3,
+        3
+      ],
+      [
+        "FIZ 101EL",
+        "Physics I Laboratory",
+        1,
+        2
+      ],
+      [
+        "TUR 121",
+        "Türk Dili I",
+        0,
+        2
+      ],
+      [
+        "CEV 103E",
+        "Introduction to Environmental Engineering & Ethics",
+        1.5,
+        2
+      ],
+      [
+        "ING 100",
+        "EAP Through Global Goals",
+        3,
+        3
+      ]
+    ],
+    [
+      [
+        "FIZ 102E",
+        "Physics II",
+        3,
+        3
+      ],
+      [
+        "FIZ 102EL",
+        "Physics II Laboratory",
+        1,
+        2
+      ],
+      [
+        "MAT 104E",
+        "Mathematics II",
+        4,
+        5
+      ],
+      [
+        "TUR 122",
+        "Türk Dili II",
+        0,
+        2
+      ],
+      [
+        "MAT 271E",
+        "Probability and Statistics",
+        3,
+        3
+      ],
+      [
+        "CEV 104E",
+        "Earth Science",
+        2,
+        2
+      ],
+      [
+        "ING 112A",
+        "Basics of Academic Writing",
+        2,
+        3
+      ],
+      [
+        "DAN 102",
+        "Girişimcilik ve Kariyer Danışmanlığı",
+        0,
+        2
+      ]
+    ]
+  ],
+  "pool": [
+    [
+      "CEV 211E",
+      "Environmental Chemistry I",
+      3,
+      4
+    ],
+    [
+      "CEV 203E",
+      "Environmental Microbiology",
+      3.5,
+      5
+    ],
+    [
+      "CEV 205E",
+      "Environmental Ecology",
+      2,
+      2
+    ],
+    [
+      "CEV 210E",
+      "Engineering Mathematics",
+      2.5,
+      3
+    ],
+    [
+      "STA 204E",
+      "Statics and Strength of Materials",
+      3,
+      3
+    ],
+    [
+      "AKM 204E",
+      "Fluid Mechanics",
+      3,
+      3
+    ],
+    [
+      "TER 201E",
+      "Thermodynamics",
+      3,
+      3
+    ],
+    [
+      "CEV 216E",
+      "Computer Applications",
+      2.5,
+      4
+    ],
+    [
+      "MAL 201E",
+      "Materials Science",
+      3,
+      3
+    ],
+    [
+      "INS 360E",
+      "Hydraulics",
+      3,
+      4
+    ],
+    [
+      "CEV 212E",
+      "Environmental Chemistry II",
+      3,
+      4
+    ],
+    [
+      "CEV 301E",
+      "Chemical Processes",
+      3,
+      3
+    ],
+    [
+      "CEV 347E",
+      "Unit Operations",
+      2.5,
+      3
+    ],
+    [
+      "CEV 242E",
+      "Hydrology",
+      2.5,
+      3
+    ],
+    [
+      "CEV 306E",
+      "Water Supply and Wastewater Disposal",
+      3,
+      4
+    ],
+    [
+      "CEV 303E",
+      "Technical Drawing (CAD)",
+      2,
+      3
+    ],
+    [
+      "CEV 343E",
+      "Water Quality Management",
+      2.5,
+      3
+    ],
+    [
+      "CEV 302E",
+      "Biological Processes",
+      3,
+      4
+    ],
+    [
+      "CEV 308E",
+      "Air Pollution",
+      2.5,
+      3
+    ],
+    [
+      "CEV 330E",
+      "Water Treatment Plant Design",
+      3,
+      4
+    ],
+    [
+      "CEV 304E",
+      "Unit Operations and Processes Lab",
+      2.5,
+      4
+    ],
+    [
+      "CEV 334E",
+      "Solid Waste Management",
+      2.5,
+      3
+    ],
+    [
+      "CEV 432E",
+      "Environmental Economics",
+      2,
+      2
+    ],
+    [
+      "CEV 401E",
+      "Wastewater Treatment Plant Design",
+      4,
+      5
+    ],
+    [
+      "CEV 429E",
+      "Industrial Pollution Control",
+      2.5,
+      3
+    ],
+    [
+      "CEV 427E",
+      "Environmental Modeling",
+      2.5,
+      3
+    ],
+    [
+      "CEV 471E",
+      "Ethics in Environmental Engineering",
+      1,
+      1
+    ],
+    [
+      "CEV 4901E",
+      "Environmental Engineering Design I",
+      4,
+      6
+    ],
+    [
+      "CEV 4902E",
+      "Environmental Engineering Design II",
+      4,
+      6
+    ],
+    [
+      "CEV 442E",
+      "Environmental Law",
+      2,
+      2
+    ],
+    [
+      "CEV 456E",
+      "Occupational Health and Safety",
+      1,
+      1
+    ],
+    [
+      "CEV 402E",
+      "Soil and Groundwater Pollution Control",
+      2,
+      2
+    ],
+    [
+      "BIL 100E",
+      "Python",
+      2,
+      3
+    ],
+    [
+      "ING 201A",
+      "Research Paper Writing",
+      2,
+      3
+    ],
+    [
+      "4-TM",
+      "Seçmeli 4-TM",
+      2,
+      "—"
+    ],
+    [
+      "7-MT",
+      "Seçmeli 7-MT",
+      2,
+      "—"
+    ],
+    [
+      "8-MT1",
+      "Seçmeli 8-MT1",
+      2,
+      "—"
+    ],
+    [
+      "8-MT2",
+      "Seçmeli 8-MT2",
+      2,
+      "—"
+    ],
+    [
+      "8-ITB",
+      "Seçmeli 8-ITB",
+      3,
+      "—"
+    ]
+  ]
+}
