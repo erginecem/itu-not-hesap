@@ -1,0 +1,383 @@
+{
+  "id": "ins30",
+  "courses": [
+    [
+      [
+        "FIZ 101",
+        "Fizik I",
+        3,
+        3
+      ],
+      [
+        "FIZ 101EL",
+        "Physics I Laboratory",
+        1,
+        2
+      ],
+      [
+        "KIM 101",
+        "Genel Kimya I",
+        3,
+        3
+      ],
+      [
+        "KIM 101EL",
+        "General Chemistry I Lab",
+        1,
+        2
+      ],
+      [
+        "MAT 103E",
+        "Mathematics I",
+        4,
+        5
+      ],
+      [
+        "INS 101",
+        "Teknik Resim",
+        2,
+        3
+      ],
+      [
+        "INS 107E",
+        "Python",
+        2,
+        3
+      ],
+      [
+        "INS 111",
+        "İnşaat Müh. Giriş ve Etik",
+        1,
+        1
+      ],
+      [
+        "ING 100",
+        "EAP Through Global Goals",
+        3,
+        3
+      ]
+    ],
+    [
+      [
+        "FIZ 102",
+        "Fizik II",
+        3,
+        3
+      ],
+      [
+        "FIZ 102EL",
+        "Physics II Laboratory",
+        1,
+        2
+      ],
+      [
+        "INS 102",
+        "Statik",
+        3,
+        4
+      ],
+      [
+        "MAT 104E",
+        "Mathematics II",
+        4,
+        5
+      ],
+      [
+        "INS 112",
+        "İnşaat Mühendisleri İçin Yer Bilimi",
+        1.5,
+        2
+      ],
+      [
+        "ING 112A",
+        "Basics of Academic Writing",
+        2,
+        3
+      ],
+      [
+        "DAN 102",
+        "Girişimcilik ve Kariyer Danışmanlığı",
+        0,
+        2
+      ],
+      [
+        "2-ITB",
+        "ITB seçmeli",
+        3,
+        "—"
+      ]
+    ]
+  ],
+  "pool": [
+    [
+      "INS 210",
+      "İnşaat Mühendisleri için Matematik",
+      2,
+      2
+    ],
+    [
+      "DNK 201",
+      "Dinamik",
+      3,
+      3
+    ],
+    [
+      "INS 217",
+      "Mukavemet I",
+      3,
+      4
+    ],
+    [
+      "TUR 121",
+      "Türk Dili I",
+      0,
+      2
+    ],
+    [
+      "INS 215",
+      "Malzeme Bilimi",
+      2.5,
+      3
+    ],
+    [
+      "INS 202",
+      "İnşaat Müh. Sayısal Yöntemler",
+      2,
+      2
+    ],
+    [
+      "ING 201A",
+      "Essentials of Research Paper Writing",
+      2,
+      3
+    ],
+    [
+      "AKM 204",
+      "Akışkanlar Mekaniği",
+      3,
+      3
+    ],
+    [
+      "INS 218",
+      "Mukavemet II",
+      3,
+      4
+    ],
+    [
+      "INS 232",
+      "Ölçme Bilgisi",
+      2,
+      3
+    ],
+    [
+      "TUR 122",
+      "Türk Dili II",
+      0,
+      2
+    ],
+    [
+      "INS 230",
+      "Yapı Malzemesi",
+      2.5,
+      3
+    ],
+    [
+      "BIL 113E",
+      "MATLAB",
+      2,
+      3
+    ],
+    [
+      "4-TB",
+      "TB seçmeli",
+      3,
+      "—"
+    ],
+    [
+      "INS 360",
+      "Hidrolik",
+      3,
+      4
+    ],
+    [
+      "INS 323",
+      "Yapı Statiği I",
+      3,
+      4
+    ],
+    [
+      "INS 325",
+      "Demiryolu Müh.",
+      2,
+      2
+    ],
+    [
+      "INS 303",
+      "Zemin Mekaniği I",
+      3.5,
+      5
+    ],
+    [
+      "INS 305",
+      "Olasılık ve İstatistik",
+      2,
+      2
+    ],
+    [
+      "INS 301",
+      "Mühendislik Ekonomisi",
+      2,
+      2
+    ],
+    [
+      "5-TM",
+      "TM seçmeli",
+      2.5,
+      "—"
+    ],
+    [
+      "INS 332E",
+      "Foundation Engineering I",
+      2.5,
+      3
+    ],
+    [
+      "INS 338",
+      "Betonarme I",
+      3,
+      4
+    ],
+    [
+      "INS 344",
+      "Çelik Yapılar I",
+      3,
+      4
+    ],
+    [
+      "INS 302",
+      "Karayolu Mühendisliği",
+      3,
+      4
+    ],
+    [
+      "INS 336",
+      "Yapı Statiği II",
+      3,
+      4
+    ],
+    [
+      "INS 304",
+      "Yapı İşletmesi",
+      3,
+      3
+    ],
+    [
+      "INS 354",
+      "Hidroloji",
+      2,
+      3
+    ],
+    [
+      "ATA 121",
+      "Atatürk İlkeleri ve İnkılap Tarihi I",
+      0,
+      2
+    ],
+    [
+      "INS 433",
+      "Betonarme II",
+      3,
+      4
+    ],
+    [
+      "INS 405",
+      "İş Sağlığı ve Güvenliği",
+      2,
+      2
+    ],
+    [
+      "INS 401",
+      "Su Kaynakları",
+      2,
+      2
+    ],
+    [
+      "INS 4901",
+      "İnşaat Müh. Tasarımı I",
+      4,
+      7
+    ],
+    [
+      "ATA 122",
+      "Atatürk İlkeleri ve İnkılap Tarihi II",
+      0,
+      2
+    ],
+    [
+      "INS 4902",
+      "İnşaat Müh. Tasarımı II",
+      4,
+      7
+    ],
+    [
+      "HUK 201",
+      "İş Hukuku",
+      3,
+      3
+    ],
+    [
+      "INS 462",
+      "Mühendislik Etiği",
+      1,
+      1
+    ],
+    [
+      "7-MT1",
+      "MT seçmeli (2 kredi)",
+      2,
+      "—"
+    ],
+    [
+      "7-MT1-25",
+      "MT seçmeli (2,5 kredi; alternatif)",
+      2.5,
+      "—"
+    ],
+    [
+      "7-MT2",
+      "MT seçmeli (2 kredi)",
+      2,
+      "—"
+    ],
+    [
+      "7-MT2-25",
+      "MT seçmeli (2,5 kredi; alternatif)",
+      2.5,
+      "—"
+    ],
+    [
+      "8-MT1",
+      "MT seçmeli (2 kredi)",
+      2,
+      "—"
+    ],
+    [
+      "8-MT1-25",
+      "MT seçmeli (2,5 kredi; alternatif)",
+      2.5,
+      "—"
+    ],
+    [
+      "8-MT2",
+      "MT seçmeli (2 kredi)",
+      2,
+      "—"
+    ],
+    [
+      "8-MT2-25",
+      "MT seçmeli (2,5 kredi; alternatif)",
+      2.5,
+      "—"
+    ]
+  ]
+}
