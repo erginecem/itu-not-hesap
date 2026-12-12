@@ -1,0 +1,299 @@
+{
+  "id": "makina",
+  "courses": [
+    [
+      [
+        "KIM 101",
+        "Genel Kimya I",
+        3,
+        3
+      ],
+      [
+        "KIM 101EL",
+        "General Chemistry I Lab",
+        1,
+        2
+      ],
+      [
+        "MAK 101",
+        "Makina Müh. Giriş ve Etik",
+        2,
+        2
+      ],
+      [
+        "MAT 103",
+        "Matematik I",
+        4,
+        5
+      ],
+      [
+        "FIZ 101E",
+        "Physics I",
+        3,
+        3
+      ],
+      [
+        "FIZ 101EL",
+        "Physics I Laboratory",
+        1,
+        2
+      ],
+      [
+        "MAK 107",
+        "Makina Tasarımına Giriş",
+        2.5,
+        3
+      ],
+      [
+        "ING 100",
+        "EAP Through Global Goals",
+        3,
+        3
+      ],
+      [
+        "MAK 198",
+        "Atölye: İş Sağlığı ve Güvenliği",
+        0,
+        2
+      ]
+    ],
+    [
+      [
+        "MAK 110E",
+        "Comput. Aided Technical Drawing",
+        2.5,
+        4
+      ],
+      [
+        "MAK 114",
+        "Lineer Cebir ve Uygulamaları",
+        2.5,
+        3
+      ],
+      [
+        "MAT 104",
+        "Matematik II",
+        4,
+        5
+      ],
+      [
+        "FIZ 102E",
+        "Physics II",
+        3,
+        3
+      ],
+      [
+        "FIZ 102EL",
+        "Physics II Laboratory",
+        1,
+        2
+      ],
+      [
+        "MAK 118",
+        "Statik",
+        2.5,
+        3
+      ],
+      [
+        "ING 112A",
+        "Basics of Academic Writing",
+        2,
+        3
+      ],
+      [
+        "MAK 104E",
+        "Introduction to Computing in Mechanical Engineering",
+        2,
+        3
+      ],
+      [
+        "MAK 199",
+        "Atölye: CAD Modelleme",
+        0,
+        2
+      ],
+      [
+        "DAN 102",
+        "Girişimcilik ve Kariyer Danışmanlığı",
+        0,
+        2
+      ]
+    ]
+  ],
+  "pool": [
+    [
+      "MAK 201E",
+      "Engineering Mathematics",
+      3,
+      4
+    ],
+    [
+      "MAK 203",
+      "Dinamik",
+      3,
+      4
+    ],
+    [
+      "MAK 205",
+      "Mukavemet I",
+      2.5,
+      3
+    ],
+    [
+      "MAK 209E",
+      "Probability and Statistics",
+      2.5,
+      3
+    ],
+    [
+      "MAK 223",
+      "Malzeme Bilimi",
+      3,
+      4
+    ],
+    [
+      "MAK 231",
+      "Termodinamik I",
+      2.5,
+      3
+    ],
+    [
+      "ITB",
+      "ITB seçmeli",
+      3,
+      3
+    ],
+    [
+      "MAK 202E",
+      "Numerical Methods",
+      2.5,
+      3
+    ],
+    [
+      "MAK 206",
+      "Mukavemet II",
+      2.5,
+      3
+    ],
+    [
+      "MAK 224E",
+      "Engineering Materials",
+      2,
+      2
+    ],
+    [
+      "MAK 232",
+      "Termodinamik II",
+      2.5,
+      3
+    ],
+    [
+      "MAK 234",
+      "Akışkanlar Mekaniği I",
+      2.5,
+      3
+    ],
+    [
+      "ELK 226",
+      "Elektrik-Elektronik Müh. Tem.",
+      2.5,
+      3
+    ],
+    [
+      "ING 201A",
+      "Essentials of Research Paper Writing",
+      2,
+      3
+    ],
+    [
+      "MAK 301",
+      "Makina Elemanları I",
+      2.5,
+      3
+    ],
+    [
+      "MAK 303",
+      "Isı Geçişi",
+      3,
+      4
+    ],
+    [
+      "MAK 305",
+      "Sistem Dinamiği ve Kontrol",
+      3,
+      4
+    ],
+    [
+      "MAK 307",
+      "İmal Usulleri",
+      3,
+      4
+    ],
+    [
+      "MAK 309",
+      "Mekanik Titreşimler",
+      2.5,
+      3
+    ],
+    [
+      "MAK 317",
+      "Mühendislik Ekonomisi",
+      1.5,
+      2
+    ],
+    [
+      "MAK 335",
+      "Akışkanlar Mekaniği II",
+      2.5,
+      3
+    ],
+    [
+      "MAK 302",
+      "Makina Elemanları II",
+      2.5,
+      3
+    ],
+    [
+      "MAK 304E",
+      "Measurement Laboratory",
+      1,
+      2
+    ],
+    [
+      "MAK 310",
+      "Makina Teorisi",
+      2.5,
+      3
+    ],
+    [
+      "MAK 401E",
+      "Mechanical Engineering Lab I",
+      1,
+      2
+    ],
+    [
+      "MAK 410",
+      "Mekanik Sistemlerin Matematik Modellemesi",
+      2.5,
+      3
+    ],
+    [
+      "MAK 4901",
+      "Makina Müh. Tasarımı I",
+      3,
+      5
+    ],
+    [
+      "MAK 402E",
+      "Mechanical Engineering Lab II",
+      1,
+      2
+    ],
+    [
+      "MAK 4902",
+      "Makina Müh. Tasarımı II",
+      5,
+      9
+    ]
+  ]
+}
