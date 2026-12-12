@@ -1,0 +1,257 @@
+{
+  "id": "met30",
+  "courses": [
+    [
+      [
+        "KIM 101",
+        "Genel Kimya I",
+        3,
+        3
+      ],
+      [
+        "KIM 101EL",
+        "General Chemistry I Lab",
+        1,
+        2
+      ],
+      [
+        "BIL 100E",
+        "Python",
+        2,
+        3
+      ],
+      [
+        "MAT 103",
+        "Matematik I",
+        4,
+        5
+      ],
+      [
+        "FIZ 101E",
+        "Physics I",
+        3,
+        3
+      ],
+      [
+        "FIZ 101EL",
+        "Physics I Laboratory",
+        1,
+        2
+      ],
+      [
+        "TUR 121",
+        "Türk Dili I",
+        0,
+        2
+      ],
+      [
+        "MET 101E",
+        "Introduction to Metallurgical and Materials Engineering and Ethics",
+        2,
+        2
+      ],
+      [
+        "ING 100",
+        "EAP Through Global Goals",
+        3,
+        3
+      ]
+    ],
+    [
+      [
+        "KIM 203",
+        "Analitik Kimya",
+        3,
+        3
+      ],
+      [
+        "FIZ 102EL",
+        "Physics II Laboratory",
+        1,
+        2
+      ],
+      [
+        "FIZ 102",
+        "Fizik II",
+        3,
+        3
+      ],
+      [
+        "MAT 104",
+        "Matematik II",
+        4,
+        5
+      ],
+      [
+        "BIL 113E",
+        "MATLAB",
+        2,
+        3
+      ],
+      [
+        "TUR 122",
+        "Türk Dili II",
+        0,
+        2
+      ],
+      [
+        "RES 107E",
+        "Technical Drawing",
+        2,
+        3
+      ],
+      [
+        "ATA 121",
+        "Atatürk İlkeleri ve İnkılap Tarihi I",
+        0,
+        2
+      ],
+      [
+        "ING 112A",
+        "Basics of Academic Writing",
+        2,
+        3
+      ],
+      [
+        "DAN 102",
+        "Girişimcilik ve Kariyer Danışmanlığı",
+        0,
+        2
+      ]
+    ]
+  ],
+  "pool": [
+    [
+      "MET 220",
+      "Mühendislik Matematiği",
+      4,
+      4
+    ],
+    [
+      "ING 201A",
+      "Research Paper Writing",
+      2,
+      3
+    ],
+    [
+      "MAT 271",
+      "Olasılık ve İstatistik",
+      3,
+      3
+    ],
+    [
+      "MET 213",
+      "Malzeme Biliminin Temelleri",
+      2.5,
+      3
+    ],
+    [
+      "MET 215",
+      "Metalurji Termodinamiği",
+      2.5,
+      3
+    ],
+    [
+      "MET 214",
+      "Çözelti Termodinamiği",
+      2.5,
+      3
+    ],
+    [
+      "MET 224",
+      "Faz Denge Diyagramları",
+      2.5,
+      3
+    ],
+    [
+      "MET 252",
+      "Malzeme Statik ve Dinamik Mukavemeti",
+      2.5,
+      3
+    ],
+    [
+      "MET 246",
+      "Malzeme Fiziği",
+      2,
+      2
+    ],
+    [
+      "MET 228",
+      "Malzeme Kimyası",
+      2,
+      2
+    ],
+    [
+      "MET 248E",
+      "Mass & Energy Balance",
+      2,
+      2
+    ],
+    [
+      "EKO 201E",
+      "Economics",
+      3,
+      3
+    ],
+    [
+      "MET 313",
+      "Kimyasal Metalurji I",
+      2,
+      2
+    ],
+    [
+      "MET 315E",
+      "Physical Metallurgy",
+      2.5,
+      3
+    ],
+    [
+      "MET 317E",
+      "Transport Phenomena",
+      2.5,
+      3
+    ],
+    [
+      "MET 335",
+      "Malzeme Elektrik Manyetik Optik Özellikleri",
+      2.5,
+      3
+    ],
+    [
+      "MET 337",
+      "Malzeme Karakterizasyon Metotları",
+      2.5,
+      3
+    ],
+    [
+      "MET 339",
+      "Malzeme Karakterizasyon Lab",
+      1,
+      2
+    ],
+    [
+      "MET 353",
+      "Tasarım Prensipleri ve Malzeme Seçimi",
+      1.5,
+      2
+    ],
+    [
+      "MET 326",
+      "Kimyasal Metalurji II",
+      2.5,
+      3
+    ],
+    [
+      "MET 328E",
+      "Introduction to Biomaterials",
+      2,
+      2
+    ],
+    [
+      "MET 344E",
+      "Mechanical Properties of Materials",
+      2,
+      2
+    ]
+  ]
+}
