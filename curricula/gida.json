@@ -1,0 +1,305 @@
+{
+  "id": "gida",
+  "courses": [
+    [
+      [
+        "FIZ 101",
+        "Fizik I",
+        3,
+        3
+      ],
+      [
+        "FIZ 101EL",
+        "Physics I Laboratory",
+        1,
+        2
+      ],
+      [
+        "KIM 101",
+        "Genel Kimya I",
+        3,
+        3
+      ],
+      [
+        "KIM 101EL",
+        "General Chemistry I Lab",
+        1,
+        2
+      ],
+      [
+        "MAT 103",
+        "Matematik I",
+        4,
+        5
+      ],
+      [
+        "TUR 121",
+        "Türk Dili I",
+        0,
+        2
+      ],
+      [
+        "GID 113E",
+        "Int. to Food Eng. and Ethics",
+        2,
+        2
+      ],
+      [
+        "ING 100",
+        "EAP Through Global Goals",
+        3,
+        3
+      ]
+    ],
+    [
+      [
+        "TUR 122",
+        "Türk Dili II",
+        0,
+        2
+      ],
+      [
+        "MAT 104",
+        "Matematik II",
+        4,
+        5
+      ],
+      [
+        "KIM 104",
+        "Organik Kimya",
+        3,
+        3
+      ],
+      [
+        "KIM 104L",
+        "Organik Kimya Lab.",
+        1,
+        2
+      ],
+      [
+        "FIZ 102E",
+        "Physics II",
+        3,
+        3
+      ],
+      [
+        "FIZ 102EL",
+        "Physics II Laboratory",
+        1,
+        2
+      ],
+      [
+        "BIL 100E",
+        "Python",
+        2,
+        3
+      ],
+      [
+        "ING 112A",
+        "Basics of Academic Writing",
+        2,
+        3
+      ],
+      [
+        "DAN 102",
+        "Girişimcilik ve Kariyer Danışmanlığı",
+        0,
+        2
+      ]
+    ]
+  ],
+  "pool": [
+    [
+      "EKO 201",
+      "Ekonomi",
+      3,
+      3
+    ],
+    [
+      "GID 210E",
+      "Engineering Mathematics",
+      4,
+      4
+    ],
+    [
+      "GID 216E",
+      "Mass and Energy Balances",
+      3,
+      3
+    ],
+    [
+      "BIL 113E",
+      "MATLAB",
+      2,
+      3
+    ],
+    [
+      "RES 107",
+      "Teknik Resim",
+      2,
+      3
+    ],
+    [
+      "GID 223E",
+      "Food Chemistry",
+      3,
+      3
+    ],
+    [
+      "ING 201A",
+      "Essentials of Research Paper Writing",
+      2,
+      3
+    ],
+    [
+      "KIM 206",
+      "Analitik Kimya ve Enstrümantal Analiz",
+      3,
+      3
+    ],
+    [
+      "KIM 206L",
+      "Analitik Kimya Lab.",
+      1,
+      2
+    ],
+    [
+      "GID 204E",
+      "Momentum Transfer",
+      3,
+      3
+    ],
+    [
+      "GID 224",
+      "Gıda Toksikolojisi, Kontaminantlar ve Katkılar",
+      3,
+      3
+    ],
+    [
+      "GID 226E",
+      "Microbiology",
+      2,
+      2
+    ],
+    [
+      "GID 214",
+      "Termodinamik",
+      3,
+      3
+    ],
+    [
+      "GID 331E",
+      "Food Eng Unit Operations I",
+      3,
+      3
+    ],
+    [
+      "GID 311",
+      "Gıda Mikrobiyolojisi I",
+      3,
+      3
+    ],
+    [
+      "GID 323",
+      "Gıda Mikrobiyolojisi Lab",
+      2,
+      4
+    ],
+    [
+      "GID 341",
+      "Isı Aktarımı",
+      3,
+      3
+    ],
+    [
+      "GID 351",
+      "Kütle Aktarımı",
+      3,
+      3
+    ],
+    [
+      "GID 306E",
+      "Food Plant Design & Economics",
+      3,
+      3
+    ],
+    [
+      "GID 322",
+      "Gıda Müh Temel İşlemler II",
+      3,
+      3
+    ],
+    [
+      "GID 332",
+      "Gıda Mühendisliği Laboratuarı",
+      2,
+      4
+    ],
+    [
+      "GID 421E",
+      "Food Technology",
+      3,
+      3
+    ],
+    [
+      "GID 312E",
+      "Food Microbiology II",
+      3,
+      3
+    ],
+    [
+      "GID 4901E",
+      "Food Engineering Design I",
+      4,
+      5
+    ],
+    [
+      "GID 433",
+      "Gıda Kalite Kontrol Lab",
+      2,
+      4
+    ],
+    [
+      "GID 409",
+      "Proses Kontrol",
+      2,
+      2
+    ],
+    [
+      "GID 424",
+      "Gıda Kalite Kontrol",
+      3,
+      3
+    ],
+    [
+      "GID 4902",
+      "Gıda Mühendisliği Tasarımı II",
+      4,
+      6
+    ],
+    [
+      "GID 408E",
+      "Statistical Methods",
+      3,
+      4
+    ],
+    [
+      "GID 450",
+      "Gıda Müh. Özel Konular",
+      3,
+      6
+    ],
+    [
+      "ITB 7",
+      "ITB seçmeli",
+      3,
+      "—"
+    ],
+    [
+      "ITB 8",
+      "ITB seçmeli",
+      3,
+      "—"
+    ]
+  ]
+}
