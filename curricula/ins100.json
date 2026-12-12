@@ -1,0 +1,383 @@
+{
+  "id": "ins100",
+  "courses": [
+    [
+      [
+        "FIZ 101E",
+        "Physics I",
+        3,
+        3
+      ],
+      [
+        "FIZ 101EL",
+        "Physics I Laboratory",
+        1,
+        2
+      ],
+      [
+        "KIM 101E",
+        "General Chemistry I",
+        3,
+        3
+      ],
+      [
+        "KIM 101EL",
+        "General Chemistry I Lab",
+        1,
+        2
+      ],
+      [
+        "MAT 103E",
+        "Mathematics I",
+        4,
+        5
+      ],
+      [
+        "INS 101E",
+        "Technical Drawing",
+        2,
+        3
+      ],
+      [
+        "INS 107E",
+        "Python",
+        2,
+        3
+      ],
+      [
+        "INS 111E",
+        "Introduction to Civil Engineering and Ethics",
+        1,
+        1
+      ],
+      [
+        "ING 100",
+        "EAP Through Global Goals",
+        3,
+        3
+      ]
+    ],
+    [
+      [
+        "FIZ 102E",
+        "Physics II",
+        3,
+        3
+      ],
+      [
+        "FIZ 102EL",
+        "Physics II Laboratory",
+        1,
+        2
+      ],
+      [
+        "INS 102E",
+        "Statics",
+        3,
+        4
+      ],
+      [
+        "MAT 104E",
+        "Mathematics II",
+        4,
+        5
+      ],
+      [
+        "INS 112E",
+        "Earth Science for Civil Engineers",
+        1.5,
+        2
+      ],
+      [
+        "ING 112A",
+        "Basics of Academic Writing",
+        2,
+        3
+      ],
+      [
+        "DAN 102",
+        "Girişimcilik ve Kariyer Danışmanlığı",
+        0,
+        2
+      ],
+      [
+        "2-ITB",
+        "ITB seçmeli",
+        3,
+        "—"
+      ]
+    ]
+  ],
+  "pool": [
+    [
+      "INS 210E",
+      "Mathematics for Civil Engineers",
+      2,
+      2
+    ],
+    [
+      "DNK 201E",
+      "Dynamics",
+      3,
+      3
+    ],
+    [
+      "INS 217E",
+      "Strength of Materials I",
+      3,
+      4
+    ],
+    [
+      "TUR 121",
+      "Türk Dili I",
+      0,
+      2
+    ],
+    [
+      "INS 215E",
+      "Materials Science",
+      2.5,
+      3
+    ],
+    [
+      "INS 202E",
+      "Numerical Methods in Civil Engineering",
+      2,
+      2
+    ],
+    [
+      "ING 201A",
+      "Essentials of Research Paper Writing",
+      2,
+      3
+    ],
+    [
+      "AKM 204E",
+      "Fluid Mechanics",
+      3,
+      3
+    ],
+    [
+      "INS 218E",
+      "Strength of Materials II",
+      3,
+      4
+    ],
+    [
+      "INS 232E",
+      "Surveying",
+      2,
+      3
+    ],
+    [
+      "TUR 122",
+      "Türk Dili II",
+      0,
+      2
+    ],
+    [
+      "INS 230E",
+      "Building Materials",
+      2.5,
+      3
+    ],
+    [
+      "BIL 113E",
+      "MATLAB",
+      2,
+      3
+    ],
+    [
+      "4-TB",
+      "TB seçmeli",
+      3,
+      "—"
+    ],
+    [
+      "INS 360E",
+      "Hydraulics",
+      3,
+      4
+    ],
+    [
+      "INS 323E",
+      "Theory of Structures I",
+      3,
+      4
+    ],
+    [
+      "INS 325E",
+      "Railway Engineering",
+      2,
+      2
+    ],
+    [
+      "INS 303E",
+      "Soil Mechanics I",
+      3.5,
+      5
+    ],
+    [
+      "INS 305E",
+      "Probability and Statistics",
+      2,
+      2
+    ],
+    [
+      "INS 301E",
+      "Engineering Economics",
+      2,
+      2
+    ],
+    [
+      "5-TM",
+      "TM seçmeli",
+      2.5,
+      "—"
+    ],
+    [
+      "INS 332E",
+      "Foundation Engineering I",
+      2.5,
+      3
+    ],
+    [
+      "INS 338E",
+      "Reinforced Concrete I",
+      3,
+      4
+    ],
+    [
+      "INS 344E",
+      "Steel Structures I",
+      3,
+      4
+    ],
+    [
+      "INS 302E",
+      "Highway Engineering",
+      3,
+      4
+    ],
+    [
+      "INS 336E",
+      "Theory of Structures II",
+      3,
+      4
+    ],
+    [
+      "INS 304E",
+      "Construction Management",
+      3,
+      3
+    ],
+    [
+      "INS 354E",
+      "Hydrology",
+      2,
+      3
+    ],
+    [
+      "ATA 121",
+      "Atatürk İlkeleri ve İnkılap Tarihi I",
+      0,
+      2
+    ],
+    [
+      "INS 433E",
+      "Reinforced Concrete II",
+      3,
+      4
+    ],
+    [
+      "INS 405E",
+      "Health and Safety in Construction",
+      2,
+      2
+    ],
+    [
+      "INS 401E",
+      "Water Resources",
+      2,
+      2
+    ],
+    [
+      "INS 4901E",
+      "Civil Engineering Design I",
+      4,
+      7
+    ],
+    [
+      "ATA 122",
+      "Atatürk İlkeleri ve İnkılap Tarihi II",
+      0,
+      2
+    ],
+    [
+      "INS 4902E",
+      "Civil Engineering Design II",
+      4,
+      7
+    ],
+    [
+      "HUK 201",
+      "İş Hukuku",
+      3,
+      3
+    ],
+    [
+      "INS 462E",
+      "Engineering Ethics",
+      1,
+      1
+    ],
+    [
+      "7-MT1",
+      "MT seçmeli (2 kredi)",
+      2,
+      "—"
+    ],
+    [
+      "7-MT1-25",
+      "MT seçmeli (2,5 kredi; alternatif)",
+      2.5,
+      "—"
+    ],
+    [
+      "7-MT2",
+      "MT seçmeli (2 kredi)",
+      2,
+      "—"
+    ],
+    [
+      "7-MT2-25",
+      "MT seçmeli (2,5 kredi; alternatif)",
+      2.5,
+      "—"
+    ],
+    [
+      "8-MT1",
+      "MT seçmeli (2 kredi)",
+      2,
+      "—"
+    ],
+    [
+      "8-MT1-25",
+      "MT seçmeli (2,5 kredi; alternatif)",
+      2.5,
+      "—"
+    ],
+    [
+      "8-MT2",
+      "MT seçmeli (2 kredi)",
+      2,
+      "—"
+    ],
+    [
+      "8-MT2-25",
+      "MT seçmeli (2,5 kredi; alternatif)",
+      2.5,
+      "—"
+    ]
+  ]
+}
