@@ -1,0 +1,257 @@
+{
+  "id": "met100",
+  "courses": [
+    [
+      [
+        "KIM 101E",
+        "General Chemistry I",
+        3,
+        3
+      ],
+      [
+        "KIM 101EL",
+        "General Chemistry I Lab",
+        1,
+        2
+      ],
+      [
+        "BIL 100E",
+        "Python",
+        2,
+        3
+      ],
+      [
+        "MAT 103E",
+        "Mathematics I",
+        4,
+        5
+      ],
+      [
+        "FIZ 101E",
+        "Physics I",
+        3,
+        3
+      ],
+      [
+        "FIZ 101EL",
+        "Physics I Laboratory",
+        1,
+        2
+      ],
+      [
+        "TUR 121",
+        "Türk Dili I",
+        0,
+        2
+      ],
+      [
+        "MET 101E",
+        "Introduction to Metallurgical and Materials Engineering and Ethics",
+        2,
+        2
+      ],
+      [
+        "ING 100",
+        "EAP Through Global Goals",
+        3,
+        3
+      ]
+    ],
+    [
+      [
+        "KIM 203E",
+        "Analytical Chemistry",
+        3,
+        3
+      ],
+      [
+        "FIZ 102EL",
+        "Physics II Laboratory",
+        1,
+        2
+      ],
+      [
+        "FIZ 102E",
+        "Physics II",
+        3,
+        3
+      ],
+      [
+        "MAT 104E",
+        "Mathematics II",
+        4,
+        5
+      ],
+      [
+        "BIL 113E",
+        "MATLAB",
+        2,
+        3
+      ],
+      [
+        "TUR 122",
+        "Türk Dili II",
+        0,
+        2
+      ],
+      [
+        "RES 107E",
+        "Technical Drawing",
+        2,
+        3
+      ],
+      [
+        "ATA 121",
+        "Atatürk İlkeleri ve İnkılap Tarihi I",
+        0,
+        2
+      ],
+      [
+        "ING 112A",
+        "Basics of Academic Writing",
+        2,
+        3
+      ],
+      [
+        "DAN 102",
+        "Girişimcilik ve Kariyer Danışmanlığı",
+        0,
+        2
+      ]
+    ]
+  ],
+  "pool": [
+    [
+      "MET 220E",
+      "Engineering Mathematics",
+      4,
+      4
+    ],
+    [
+      "ING 201A",
+      "Research Paper Writing",
+      2,
+      3
+    ],
+    [
+      "MAT 271E",
+      "Probability and Statistics",
+      3,
+      3
+    ],
+    [
+      "MET 213E",
+      "Fundamentals of Materials Science",
+      2.5,
+      3
+    ],
+    [
+      "MET 215E",
+      "Metallurgical Thermodynamics",
+      2.5,
+      3
+    ],
+    [
+      "MET 214E",
+      "Solution Thermodynamics",
+      2.5,
+      3
+    ],
+    [
+      "MET 224E",
+      "Phase Equilibrium Diagrams",
+      2.5,
+      3
+    ],
+    [
+      "MET 252E",
+      "Static and Dynamic Strength of Materials",
+      2.5,
+      3
+    ],
+    [
+      "MET 246E",
+      "Materials Physics",
+      2,
+      2
+    ],
+    [
+      "MET 228E",
+      "Materials Chemistry",
+      2,
+      2
+    ],
+    [
+      "MET 248E",
+      "Mass & Energy Balance",
+      2,
+      2
+    ],
+    [
+      "EKO 201E",
+      "Economics",
+      3,
+      3
+    ],
+    [
+      "MET 313E",
+      "Chemical Metallurgy I",
+      2,
+      2
+    ],
+    [
+      "MET 315E",
+      "Physical Metallurgy",
+      2.5,
+      3
+    ],
+    [
+      "MET 317E",
+      "Transport Phenomena",
+      2.5,
+      3
+    ],
+    [
+      "MET 335E",
+      "Electrical Magnetic Optical Properties",
+      2.5,
+      3
+    ],
+    [
+      "MET 337E",
+      "Materials Characterization Methods",
+      2.5,
+      3
+    ],
+    [
+      "MET 339E",
+      "Materials Characterization Lab",
+      1,
+      2
+    ],
+    [
+      "MET 353E",
+      "Design Principles and Materials Selection",
+      1.5,
+      2
+    ],
+    [
+      "MET 326E",
+      "Chemical Metallurgy II",
+      2.5,
+      3
+    ],
+    [
+      "MET 328E",
+      "Introduction to Biomaterials",
+      2,
+      2
+    ],
+    [
+      "MET 344E",
+      "Mechanical Properties of Materials",
+      2,
+      2
+    ]
+  ]
+}
