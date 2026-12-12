@@ -1,0 +1,209 @@
+{
+  "id": "mim100",
+  "courses": [
+    [
+      [
+        "MAT 103E",
+        "Mathematics I",
+        4,
+        5
+      ],
+      [
+        "TES 111E",
+        "Project I",
+        5,
+        8
+      ],
+      [
+        "TES 112E",
+        "Visual Communication I",
+        3,
+        4
+      ],
+      [
+        "TES 113E",
+        "Basic Design and Visual Arts",
+        2,
+        4
+      ],
+      [
+        "ING 100",
+        "EAP Through Global Goals",
+        3,
+        3
+      ],
+      [
+        "ITB 1",
+        "ITB seçmeli",
+        3,
+        "—"
+      ]
+    ],
+    [
+      [
+        "TES 121E",
+        "Project II",
+        5,
+        8
+      ],
+      [
+        "MIM 106E",
+        "Yapı Mekaniği",
+        3,
+        4
+      ],
+      [
+        "TES 122E",
+        "Visual Communication II",
+        3,
+        4
+      ],
+      [
+        "MIM 120E",
+        "Computational Design Tools and Methods",
+        2,
+        3
+      ],
+      [
+        "ING 112A",
+        "Basics of Academic Writing",
+        2,
+        3
+      ],
+      [
+        "DAN 102",
+        "Girişimcilik ve Kariyer Danışmanlığı",
+        0,
+        2
+      ],
+      [
+        "ITB 2",
+        "ITB seçmeli",
+        3,
+        "—"
+      ]
+    ]
+  ],
+  "pool": [
+    [
+      "ING 201A",
+      "Essentials of Research Paper Writing",
+      2,
+      3
+    ],
+    [
+      "MIM 209E",
+      "Mimarlık Tarihi I",
+      3,
+      3
+    ],
+    [
+      "MIM 231E",
+      "Yapı Malzemesi",
+      3,
+      4
+    ],
+    [
+      "MIM 208E",
+      "Yapısal Analiz ve Tasarım I",
+      3,
+      4
+    ],
+    [
+      "MIM 203E",
+      "Mimarlıkta Yapı ve Yapım",
+      3.5,
+      4
+    ],
+    [
+      "MIM 211E",
+      "Mimari Proje III",
+      5,
+      8
+    ],
+    [
+      "MIM 210E",
+      "Mimarlık Tarihi II",
+      3,
+      3
+    ],
+    [
+      "MIM 213E",
+      "Yapısal Analiz ve Tasarım II",
+      3,
+      4
+    ],
+    [
+      "MIM 212E",
+      "Mimari Proje IV",
+      5,
+      8
+    ],
+    [
+      "MIM 204E",
+      "Yapı Elemanları Tasarımı",
+      4,
+      5
+    ],
+    [
+      "MIM 246E",
+      "Çevre Kontrolü Stüdyosu",
+      5,
+      8
+    ],
+    [
+      "EKO 201E",
+      "Ekonomi",
+      3,
+      3
+    ],
+    [
+      "MIM 351E",
+      "Mimari Proje V",
+      5,
+      8
+    ],
+    [
+      "MIM 333E",
+      "Yapım Sistemleri",
+      2,
+      2
+    ],
+    [
+      "MIM 304E",
+      "Mimarlık Tarihi III",
+      3,
+      3
+    ],
+    [
+      "MIM 322E",
+      "Tarihi Çevre Koruma ve Restorasyon",
+      2,
+      2
+    ],
+    [
+      "MIM 306E",
+      "Şehircilik ve İmar Hukuku",
+      2.5,
+      4
+    ],
+    [
+      "MIM 312E",
+      "Mimari Proje VI",
+      5,
+      8
+    ],
+    [
+      "MIM 359E",
+      "Yapım Yönetimi ve Ekonomisi",
+      4,
+      5
+    ],
+    [
+      "MIM 361E",
+      "Rölöve ve Restorasyon Stüdyosu",
+      3,
+      4
+    ]
+  ]
+}
