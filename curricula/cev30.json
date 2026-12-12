@@ -1,0 +1,341 @@
+{
+  "id": "cev30",
+  "courses": [
+    [
+      [
+        "KIM 101E",
+        "General Chemistry I",
+        3,
+        3
+      ],
+      [
+        "KIM 101EL",
+        "General Chemistry I Lab",
+        1,
+        2
+      ],
+      [
+        "MAT 103",
+        "Matematik I",
+        4,
+        5
+      ],
+      [
+        "FIZ 101E",
+        "Physics I",
+        3,
+        3
+      ],
+      [
+        "FIZ 101EL",
+        "Physics I Laboratory",
+        1,
+        2
+      ],
+      [
+        "TUR 121",
+        "Türk Dili I",
+        0,
+        2
+      ],
+      [
+        "CEV 103",
+        "Çevre Müh. Giriş ve Etik",
+        1.5,
+        2
+      ],
+      [
+        "ING 100",
+        "EAP Through Global Goals",
+        3,
+        3
+      ]
+    ],
+    [
+      [
+        "FIZ 102E",
+        "Physics II",
+        3,
+        3
+      ],
+      [
+        "FIZ 102EL",
+        "Physics II Laboratory",
+        1,
+        2
+      ],
+      [
+        "MAT 104E",
+        "Mathematics II",
+        4,
+        5
+      ],
+      [
+        "TUR 122",
+        "Türk Dili II",
+        0,
+        2
+      ],
+      [
+        "MAT 271E",
+        "Probability and Statistics",
+        3,
+        3
+      ],
+      [
+        "CEV 104",
+        "Yer Bilimi",
+        2,
+        2
+      ],
+      [
+        "ING 112A",
+        "Basics of Academic Writing",
+        2,
+        3
+      ],
+      [
+        "DAN 102",
+        "Girişimcilik ve Kariyer Danışmanlığı",
+        0,
+        2
+      ]
+    ]
+  ],
+  "pool": [
+    [
+      "CEV 211",
+      "Çevre Kimyası I",
+      3,
+      4
+    ],
+    [
+      "CEV 203",
+      "Çevre Mikrobiyolojisi",
+      3.5,
+      5
+    ],
+    [
+      "CEV 205",
+      "Çevre Ekolojisi",
+      2,
+      2
+    ],
+    [
+      "CEV 210",
+      "Mühendislik Matematiği",
+      2.5,
+      3
+    ],
+    [
+      "STA 204",
+      "Statik ve Mukavemet",
+      3,
+      3
+    ],
+    [
+      "AKM 204",
+      "Akışkanlar Mekaniği",
+      3,
+      3
+    ],
+    [
+      "TER 201",
+      "Termodinamik",
+      3,
+      3
+    ],
+    [
+      "CEV 216",
+      "Çevre Müh. Bilgisayar Uygulamaları",
+      2.5,
+      4
+    ],
+    [
+      "MAL 201",
+      "Malzeme Bilimi",
+      3,
+      3
+    ],
+    [
+      "INS 360",
+      "Hidrolik",
+      3,
+      4
+    ],
+    [
+      "CEV 212",
+      "Çevre Kimyası II",
+      3,
+      4
+    ],
+    [
+      "CEV 301",
+      "Kimyasal Prosesler",
+      3,
+      3
+    ],
+    [
+      "CEV 347",
+      "Temel İşlemler",
+      2.5,
+      3
+    ],
+    [
+      "CEV 242",
+      "Hidroloji",
+      2.5,
+      3
+    ],
+    [
+      "CEV 306",
+      "Su Temini ve Atıksuların Uzaklaştırılması",
+      3,
+      4
+    ],
+    [
+      "CEV 303",
+      "Teknik Resim (CAD)",
+      2,
+      3
+    ],
+    [
+      "CEV 343",
+      "Su Kalitesi Yönetimi",
+      2.5,
+      3
+    ],
+    [
+      "CEV 302",
+      "Biyolojik Prosesler",
+      3,
+      4
+    ],
+    [
+      "CEV 308",
+      "Hava Kirlenmesi",
+      2.5,
+      3
+    ],
+    [
+      "CEV 330",
+      "Su Arıtma Tesisi Tasarımı",
+      3,
+      4
+    ],
+    [
+      "CEV 304",
+      "Temel İşlemler ve Prosesler Lab",
+      2.5,
+      4
+    ],
+    [
+      "CEV 334",
+      "Katı Atık Yönetimi",
+      2.5,
+      3
+    ],
+    [
+      "CEV 432",
+      "Çevre Ekonomisi",
+      2,
+      2
+    ],
+    [
+      "CEV 401",
+      "Atıksu Arıtma Tesisi Tasarımı",
+      4,
+      5
+    ],
+    [
+      "CEV 429",
+      "Endüstriyel Kirlenme Kontrolü",
+      2.5,
+      3
+    ],
+    [
+      "CEV 427",
+      "Çevre Modellemesi Esasları",
+      2.5,
+      3
+    ],
+    [
+      "CEV 471",
+      "Çevre Mühendisliğinde Etik",
+      1,
+      1
+    ],
+    [
+      "CEV 4901",
+      "Çevre Müh. Tasarımı I",
+      4,
+      6
+    ],
+    [
+      "CEV 4902",
+      "Çevre Müh. Tasarımı II",
+      4,
+      6
+    ],
+    [
+      "CEV 442",
+      "Çevre Hukuku",
+      2,
+      2
+    ],
+    [
+      "CEV 456",
+      "İş Sağlığı ve Güvenliği",
+      1,
+      1
+    ],
+    [
+      "CEV 402",
+      "Toprak ve Yeraltı Suyu Kirliliği Kontrolü",
+      2,
+      2
+    ],
+    [
+      "BIL 100E",
+      "Python",
+      2,
+      3
+    ],
+    [
+      "ING 201A",
+      "Research Paper Writing",
+      2,
+      3
+    ],
+    [
+      "4-TM",
+      "Seçmeli 4-TM",
+      2,
+      "—"
+    ],
+    [
+      "7-MT",
+      "Seçmeli 7-MT",
+      2,
+      "—"
+    ],
+    [
+      "8-MT1",
+      "Seçmeli 8-MT1",
+      2,
+      "—"
+    ],
+    [
+      "8-MT2",
+      "Seçmeli 8-MT2",
+      2,
+      "—"
+    ],
+    [
+      "8-ITB",
+      "Seçmeli 8-ITB",
+      3,
+      "—"
+    ]
+  ]
+}
