@@ -1,0 +1,233 @@
+{
+  "id": "icm",
+  "courses": [
+    [
+      [
+        "TES 112E",
+        "Visual Communication I",
+        3,
+        4
+      ],
+      [
+        "MAT 103E",
+        "Mathematics I",
+        4,
+        5
+      ],
+      [
+        "TES 111E",
+        "Project I",
+        5,
+        8
+      ],
+      [
+        "TES 113E",
+        "Basic Design and Visual Arts",
+        2,
+        4
+      ],
+      [
+        "ICM 119E",
+        "Introduction to Interior Architecture & Ethics",
+        2,
+        2
+      ],
+      [
+        "ING 100",
+        "EAP Through Global Goals",
+        3,
+        3
+      ]
+    ],
+    [
+      [
+        "MIM 106",
+        "Yapı Mekaniği",
+        3,
+        4
+      ],
+      [
+        "ICM 104",
+        "İç Mimarlıkta Tarih ve Kuram I",
+        3,
+        3
+      ],
+      [
+        "TES 121E",
+        "Project II",
+        5,
+        8
+      ],
+      [
+        "TES 122E",
+        "Visual Communication II",
+        3,
+        4
+      ],
+      [
+        "BIL 100E",
+        "Python",
+        2,
+        3
+      ],
+      [
+        "ING 112A",
+        "Basics of Academic Writing",
+        2,
+        3
+      ],
+      [
+        "DAN 102",
+        "Girişimcilik ve Kariyer Danışmanlığı",
+        0,
+        2
+      ]
+    ]
+  ],
+  "pool": [
+    [
+      "MIM 203E",
+      "Building and Construction in Architecture",
+      3.5,
+      4
+    ],
+    [
+      "ING 201A",
+      "Research Paper Writing",
+      2,
+      3
+    ],
+    [
+      "ICM 204",
+      "İç Mimarlıkta Tarih ve Kuram II",
+      3,
+      3
+    ],
+    [
+      "ICM 209E",
+      "Interior Architecture Design Fundamentals Studio",
+      5,
+      8
+    ],
+    [
+      "ICM 233",
+      "Yapı Malzemesi",
+      3,
+      4
+    ],
+    [
+      "MIM 246E",
+      "Environmental Control Studio",
+      5,
+      8
+    ],
+    [
+      "ICM 246",
+      "İç Mimarlık Projesi I",
+      5,
+      8
+    ],
+    [
+      "ICM 205",
+      "İç Mimarlıkta Tarih ve Kuram III",
+      3,
+      3
+    ],
+    [
+      "ICM 206E",
+      "Survey and Representation Techniques",
+      3.5,
+      4
+    ],
+    [
+      "ITB 4",
+      "ITB seçmeli",
+      3,
+      "—"
+    ],
+    [
+      "EKO 201E",
+      "Economics",
+      3,
+      3
+    ],
+    [
+      "ICM 349",
+      "İç Mimarlık Projesi II",
+      5,
+      8
+    ],
+    [
+      "ICM 219",
+      "Tasarım Araştırmalarına Giriş",
+      2,
+      3
+    ],
+    [
+      "ICM 351E",
+      "Space and Furniture",
+      2.5,
+      4
+    ],
+    [
+      "ICM 355E",
+      "Colour and Light in Interior Architecture",
+      2,
+      3
+    ],
+    [
+      "ICM 374",
+      "Meslek Pratiği",
+      2.5,
+      4
+    ],
+    [
+      "ICM 366E",
+      "Interior Architecture Design Studio III",
+      5,
+      8
+    ],
+    [
+      "ICM 368E",
+      "Interior Finishing Systems",
+      3,
+      5
+    ],
+    [
+      "ICM 449",
+      "İç Mimarlık Projesi IV",
+      5,
+      8
+    ],
+    [
+      "ICM 447E",
+      "Adaptive Reuse",
+      2,
+      3
+    ],
+    [
+      "ITB 7",
+      "ITB seçmeli",
+      3,
+      "—"
+    ],
+    [
+      "ICM 4902",
+      "Diploma Projesi",
+      5,
+      9
+    ],
+    [
+      "ICM 408E",
+      "Communication Design in Interior Architecture",
+      1.5,
+      2
+    ],
+    [
+      "ITB 8",
+      "ITB seçmeli",
+      3,
+      "—"
+    ]
+  ]
+}
