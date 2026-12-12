@@ -1,0 +1,233 @@
+{
+  "id": "peyzaj",
+  "courses": [
+    [
+      [
+        "TES 112E",
+        "Visual Communication I",
+        3,
+        4
+      ],
+      [
+        "MAT 103E",
+        "Mathematics I",
+        4,
+        5
+      ],
+      [
+        "TES 111E",
+        "Project I",
+        5,
+        8
+      ],
+      [
+        "PEM 119E",
+        "Introduction to Landscape Architecture & Ethics",
+        2,
+        2
+      ],
+      [
+        "TES 113E",
+        "Basic Design and Visual Arts",
+        2,
+        4
+      ],
+      [
+        "ING 100",
+        "EAP Through Global Goals",
+        3,
+        3
+      ]
+    ],
+    [
+      [
+        "PEM 134E",
+        "Plant Material I",
+        3,
+        4
+      ],
+      [
+        "PEM 120E",
+        "Natural Systems & Design",
+        2,
+        2
+      ],
+      [
+        "TES 121E",
+        "Project II",
+        5,
+        8
+      ],
+      [
+        "PEM 126E",
+        "History, Theory & Criticism in Landscape Architecture I",
+        3,
+        3
+      ],
+      [
+        "TES 122E",
+        "Visual Communication II",
+        3,
+        4
+      ],
+      [
+        "ING 112A",
+        "Basics of Academic Writing",
+        2,
+        3
+      ],
+      [
+        "DAN 102",
+        "Girişimcilik ve Kariyer Danışmanlığı",
+        0,
+        2
+      ]
+    ]
+  ],
+  "pool": [
+    [
+      "PEM 231E",
+      "Plant Material II",
+      3,
+      4
+    ],
+    [
+      "PEM 209E",
+      "Landform & Built Environment Studio",
+      5,
+      8
+    ],
+    [
+      "PEM 225E",
+      "History, Theory & Criticism II",
+      3,
+      3
+    ],
+    [
+      "PEM 205E",
+      "Computer Aided Landscape Architecture",
+      2,
+      3
+    ],
+    [
+      "PEM 242E",
+      "Landscape Ecology",
+      2,
+      2
+    ],
+    [
+      "ING 201A",
+      "Research Paper Writing",
+      2,
+      3
+    ],
+    [
+      "PEM 214E",
+      "Resilient Urban Design",
+      3,
+      4
+    ],
+    [
+      "PEM 210E",
+      "Planting Design Studio",
+      3,
+      4
+    ],
+    [
+      "PEM 212E",
+      "Landscape Design I",
+      5,
+      8
+    ],
+    [
+      "PEM 253E",
+      "Landscape Construction I",
+      3,
+      4
+    ],
+    [
+      "PEM 303E",
+      "Introduction to GIS",
+      2,
+      3
+    ],
+    [
+      "PEM 311E",
+      "Landscape Design II",
+      5,
+      8
+    ],
+    [
+      "PEM 307E",
+      "Urbanism & Planning Law",
+      2.5,
+      4
+    ],
+    [
+      "PEM 305E",
+      "Landscape Construction II",
+      3,
+      4
+    ],
+    [
+      "PEM 316E",
+      "Urban Landscape Planning & Design",
+      3,
+      3
+    ],
+    [
+      "PEM 324E",
+      "Landscape Management",
+      2,
+      2
+    ],
+    [
+      "PEM 356E",
+      "Rural Landscape Planning & Design",
+      3,
+      4
+    ],
+    [
+      "PEM 312E",
+      "Landscape Design III",
+      5,
+      8
+    ],
+    [
+      "PEM 411E",
+      "Landscape Design IV",
+      5,
+      8
+    ],
+    [
+      "PEM 407E",
+      "Construction Drawing Techniques",
+      3,
+      4
+    ],
+    [
+      "EKO 201E",
+      "Economics",
+      3,
+      3
+    ],
+    [
+      "PEM 4902E",
+      "Graduation Project",
+      5,
+      9
+    ],
+    [
+      "PEM 406E",
+      "Professional Practice & Ethics",
+      2,
+      2
+    ],
+    [
+      "ITB",
+      "ITB seçmeli",
+      3,
+      "—"
+    ]
+  ]
+}
