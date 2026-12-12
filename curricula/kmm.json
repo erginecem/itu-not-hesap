@@ -1,0 +1,305 @@
+{
+  "id": "kmm",
+  "courses": [
+    [
+      [
+        "MAT 103",
+        "Matematik I",
+        4,
+        5
+      ],
+      [
+        "RES 107",
+        "Teknik Resim",
+        2,
+        3
+      ],
+      [
+        "FIZ 101",
+        "Fizik I",
+        3,
+        3
+      ],
+      [
+        "FIZ 101EL",
+        "Physics I Laboratory",
+        1,
+        2
+      ],
+      [
+        "KIM 101",
+        "Genel Kimya I",
+        3,
+        3
+      ],
+      [
+        "KIM 101EL",
+        "General Chemistry I Lab",
+        1,
+        2
+      ],
+      [
+        "KMM 111",
+        "Kimya Müh. Giriş ve Etik",
+        1,
+        1
+      ],
+      [
+        "ING 100",
+        "EAP Through Global Goals",
+        3,
+        3
+      ]
+    ],
+    [
+      [
+        "MAT 104",
+        "Matematik II",
+        4,
+        5
+      ],
+      [
+        "KIM 206",
+        "Analitik Kimya & Enst Analizi",
+        3,
+        3
+      ],
+      [
+        "KIM 206L",
+        "Analitik Kimya Lab.",
+        1,
+        2
+      ],
+      [
+        "FIZ 102E",
+        "Physics II",
+        3,
+        3
+      ],
+      [
+        "FIZ 102EL",
+        "Physics II Laboratory",
+        1,
+        2
+      ],
+      [
+        "BIL 100E",
+        "Python",
+        2,
+        3
+      ],
+      [
+        "ING 112A",
+        "Basics of Academic Writing",
+        2,
+        3
+      ],
+      [
+        "DAN 102",
+        "Girişimcilik ve Kariyer Danışmanlığı",
+        0,
+        2
+      ]
+    ]
+  ],
+  "pool": [
+    [
+      "KMM 210E",
+      "Engineering Mathematics",
+      4,
+      4
+    ],
+    [
+      "KMM 211",
+      "Kütle ve Enerji Denklikleri",
+      3,
+      3
+    ],
+    [
+      "MAT 271E",
+      "Probability and Statistics",
+      3,
+      3
+    ],
+    [
+      "EKO 201",
+      "Ekonomi",
+      3,
+      3
+    ],
+    [
+      "ING 201A",
+      "Essentials of Research Paper Writing",
+      2,
+      3
+    ],
+    [
+      "KMM 222E",
+      "Computational Methods in Chemical Engineering",
+      3,
+      4
+    ],
+    [
+      "KIM 104",
+      "Organik Kimya",
+      3,
+      3
+    ],
+    [
+      "KIM 104L",
+      "Organik Kimya Lab.",
+      1,
+      2
+    ],
+    [
+      "KMM 224",
+      "Kimya Müh. Termodinamiği",
+      4,
+      5
+    ],
+    [
+      "KMM 220",
+      "Akışkanlar Mekaniği",
+      3,
+      3
+    ],
+    [
+      "MAL 201",
+      "Malzeme Bilimi",
+      3,
+      3
+    ],
+    [
+      "KMM 315E",
+      "Physical Chemistry for Chemical Engineering",
+      3,
+      3
+    ],
+    [
+      "KMM 305E",
+      "Heat and Mass Transfer",
+      4,
+      4
+    ],
+    [
+      "KMM 332",
+      "Ayırma İşlemleri",
+      4,
+      4
+    ],
+    [
+      "KMM 308E",
+      "Chemical Reaction Engineering",
+      4,
+      5
+    ],
+    [
+      "KMM 342E",
+      "Mathematical Modelling in Chemical Engineering",
+      3,
+      3
+    ],
+    [
+      "KMM 4901",
+      "Kimya Mühendisliği Tasarımı I",
+      4,
+      5
+    ],
+    [
+      "KMM 451",
+      "Kimya Mühendisliği Lab. I",
+      2,
+      4
+    ],
+    [
+      "KMM 411E",
+      "Process Control",
+      3,
+      3
+    ],
+    [
+      "KMM 412",
+      "Kimyasal Teknolojiler",
+      3,
+      3
+    ],
+    [
+      "KMM 483",
+      "Araştırma Projesi I",
+      2,
+      4
+    ],
+    [
+      "KMM 4902E",
+      "Chemical Engineering Design II",
+      4,
+      5
+    ],
+    [
+      "KMM 462",
+      "Kimya Mühendisliği Lab II",
+      2,
+      4
+    ],
+    [
+      "KMM 434",
+      "Kalite, Çevre ve Güvenlik",
+      3,
+      3
+    ],
+    [
+      "KMM 484",
+      "Araştırma Projesi II",
+      2,
+      4
+    ],
+    [
+      "5-ITB",
+      "Seçmeli 5-ITB",
+      3,
+      "—"
+    ],
+    [
+      "5-TM",
+      "Seçmeli 5-TM",
+      3,
+      "—"
+    ],
+    [
+      "5-TB",
+      "Seçmeli 5-TB",
+      3,
+      "—"
+    ],
+    [
+      "6-MT",
+      "Seçmeli 6-MT",
+      3,
+      "—"
+    ],
+    [
+      "6-ITB",
+      "Seçmeli 6-ITB",
+      3,
+      "—"
+    ],
+    [
+      "7-MT1",
+      "Seçmeli 7-MT1",
+      3,
+      "—"
+    ],
+    [
+      "7-MT2",
+      "Seçmeli 7-MT2",
+      3,
+      "—"
+    ],
+    [
+      "8-MT",
+      "Seçmeli 8-MT",
+      3,
+      "—"
+    ]
+  ]
+}
